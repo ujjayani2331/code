@@ -1,0 +1,3 @@
+# Simple addition in Python
+result = 33 + 10
+print("The sum is:", result)
